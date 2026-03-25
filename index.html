@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartTrip AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body><!-- Hero Section -->
+<header>
+    <h1>🌍 SmartTrip AI</h1>
+    <p>Travel better with AI ✈️</p>
+    <button onclick="scrollToPlanner()">Plan Your Trip</button>
+</header>
+
+<!-- Planner Form -->
+<section id="planner">
+    <h2>Plan Your Trip</h2>
+
+    <input type="text" id="destination" placeholder="Enter Destination">
+
+    <select id="budget">
+        <option value="Low">Low Budget</option>
+        <option value="Medium">Medium Budget</option>
+        <option value="Luxury">Luxury</option>
+    </select>
+
+    <input type="number" id="days" placeholder="Number of Days">
+
+    <select id="interest">
+        <option value="Adventure">Adventure</option>
+        <option value="Relaxation">Relaxation</option>
+        <option value="Cultural">Cultural</option>
+        <option value="Food">Food</option>
+    </select>
+
+    <button onclick="generatePlan()">Generate Plan</button>
+</section>
+
+<!-- Result Section -->
+<section id="result" class="hidden">
+    <h2>Your AI Travel Plan</h2>
+    <div id="output"></div>
+</section>
+
+<footer>
+    <p>© 2026 SmartTrip AI</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
